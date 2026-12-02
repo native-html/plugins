@@ -38,7 +38,7 @@ export interface Coordinates {
 }
 
 // @public
-export const DEFAULT_FONT_WEIGHT_COEFFS: FontWeightCoefficients;
+export const defaultFontWeightCoeffs: FontWeightCoefficients;
 
 // @public (undocumented)
 export interface DisplayCell extends CellProperties {

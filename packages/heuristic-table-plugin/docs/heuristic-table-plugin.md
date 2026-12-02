@@ -212,7 +212,7 @@ Element model required for colgroup children to be available to the table layout
 </td></tr>
 <tr><td>
 
-[DEFAULT\_FONT\_WEIGHT\_COEFFS](./heuristic-table-plugin.default_font_weight_coeffs.md)
+[defaultFontWeightCoeffs](./heuristic-table-plugin.defaultfontweightcoeffs.md)
 
 
 </td><td>
