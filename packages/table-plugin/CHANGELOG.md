@@ -3,6 +3,19 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [6.0.0-alpha.2](github.com/native-html/plugins/compare/@native-html/table-plugin@5.3.1...@native-html/table-plugin@6.0.0-alpha.2) (2026-12-02)
+
+### Bug Fixes
+
+* adjust tests after version bump ([bab83b9](github.com/native-html/plugins/commits/bab83b94a79d2ac9d658c7e44665381ae79f4021)) - by @5ZYSZ3K
+* bring back workspace access for @native-html/plugins-core ([d1d8b9c](github.com/native-html/plugins/commits/d1d8b9c8bdea9c49cbec9e894a3d9fde3f1e7ee0)) - by @5ZYSZ3K
+* remove @formidable-webview/ersatz ([d04a6d5](github.com/native-html/plugins/commits/d04a6d5594bf8ca66c419490fd5162dee2e0cff9)) - by @5ZYSZ3K
+
+### Features
+
+* fix example app and switch from react-native-render-html to @native-html/render ([5cd0239](github.com/native-html/plugins/commits/5cd0239140bce1610186fcc1a8921f1f35ef4337)) - by @5ZYSZ3K
+* upgrade all packages and bring libraries to work ([228ce17](github.com/native-html/plugins/commits/228ce174f2598c2aa6ed9b78fcd1f0d43d439d0a)) - by @5ZYSZ3K
+
 # [6.0.0-alpha.1](github.com/native-html/plugins/compare/@native-html/table-plugin@6.0.0-alpha.0...@native-html/table-plugin@6.0.0-alpha.1) (2026-04-15)
 
 ### Bug Fixes
